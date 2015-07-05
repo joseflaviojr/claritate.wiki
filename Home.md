@@ -6,6 +6,19 @@ Metaheuristic algorithm for one-dimensional clustering of related nodes in graph
 
 _"Alia claritas solis, alia claritas lunae et alia claritas stellarum; stella enim a stella differt in claritate." (1Cor 15:41)_
 
+##Linguagens / Languages
+
+O Claritate está disponível em duas linguagens de programação: **C++** e **R**.
+
+Para executar a versão em R:
+To run the R version:
+
+    source("http://www.joseflavio.com/claritate/Claritate.R")
+    Claritate(grafo=barabasi.game(300, directed=FALSE))
+
+As instruções para utilizar a versão em C++ estão descritas nos capítulos seguintes.
+The instructions for using the C++ version are described in the following chapters.
+
 ##Compilação / Compilation
 
 Para compilar o código fonte, execute no console o comando abaixo.
