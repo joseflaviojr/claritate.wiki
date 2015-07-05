@@ -11,12 +11,14 @@ _"Alia claritas solis, alia claritas lunae et alia claritas stellarum; stella en
 O Claritate está disponível em duas linguagens de programação: **C++** e **R**.
 
 Para executar a versão em R:
+
 To run the R version:
 
     source("http://www.joseflavio.com/claritate/Claritate.R")
     Claritate(grafo=barabasi.game(300, directed=FALSE))
 
 As instruções para utilizar a versão em C++ estão descritas nos capítulos seguintes.
+
 The instructions for using the C++ version are described in the following chapters.
 
 ##Compilação / Compilation
